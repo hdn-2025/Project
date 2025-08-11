@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tony Stark | Iron Man</title>
+  <link rel="stylesheet" href="index.css" />
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+
+
+
+header button p{font-size: 1em;
+}
+
+header nav a{text-decoration: none;}
+.topbox  {display: flex;
+    justify-content: space-between;
+}
+
+.social-icons {display: flex;
+    flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 10px;}
+
+.social-icons a img{border-radius: 20%;}
+
+.icon{gap: 150px;
+}
+#call-button{background-color: transparent;
+font-weight: bolder;
+color: darkgoldenrod;
+border-radius: 50%;}
+#email-button{background-color: transparent;
+font-weight: bolder;
+color: darkgoldenrod;
+border-radius: 50%;}
+
+</style>
+</head>
+<body>
+  <header>
+    <div class="container">
+        <div class="topbox">
+      <h1 class="logo">Tony Stark</h1>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-label="Toggle Dark Mode"><p>❂</p></button>
+    </div>
+    </div>
+  </header>
+       
+
+  <main>
+    <section id="home">
+      <div class="container home-content">
+        
+
+   <div class="profile-frame">
+      <img id="profile-img" src="images/tony1.jpg" alt="Tony Stark Profile" />
+    </div>
+    
+    <div class="intro-text">
+      
+      <h1>Genius, Billionaire, <br>
+         <span>Phillantrophist.</span></h1>
+      
+          
+          
+    
+    </div>
+  </div>
+</section>
+
+        <article class="intro">
+          <img src="images/tony.jpg" alt="tony" height="500px" width="100%">
+            
+          <h2>I’m Tony Stark and I'm IRON MAN</h2>
+          <p>Inventor of the Iron Man suit and founder of Stark Industries. I build cool stuff, save the world occasionally, and enjoy a good coffee.
+          </p>
+
+       <section class="social-icons"> 
+          <a href="resume.txt" class="btn" download>Download Resume</a>
+          <section class="icon">
+                      <br>
+            <a href="https://github.com/"><img src="images/git.png" alt="git" height="47px" width="50px"></a>
+            <a href="https://in.linkedin.com/"><img src="images/linked.png" alt="linked" height="47px" width="50px"></a>
+            <a href="https://www.facebook.com/"><img src="images/fb.png" alt="fb" height="47px" width="50px"></a>
+            <a href="https://www.instagram.com/"><img src="images/insta.png" alt="insta" height="47px" width="50px"></a> 
+            </section>  
+       </section>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about">
+        <h2>About Me</h2>
+        <article>
+          <img src="images/tony1.jpg" alt="Tony stark ironman" />
+          <div>
+            <p>I'm the CEO of Stark Industries and the original Iron Man. I specialize in AI, clean energy, and exosuits that can fly. I’ve saved the world... more than once.</p>
+            <button class="btn">Read More</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <article class="skills">
+          <div class="skill">
+            <label>Engineering</label>
+            <progress value="95" max="100"></progress>
+          </div>
+          <div class="skill">
+            <label>Artificial Intelligence</label>
+            <progress value="90" max="100"></progress>
+          </div>
+          <div class="skill">
+            <label>Combat Strategy</label>
+            <progress value="85" max="100"></progress>
+          </div>
+          <div class="skill">
+            <label>Innovation</label>
+            <progress value="100" max="100"></progress>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+  <div class="container">
+    <header>
+      <h2 id="projects-heading">My Creations & Projects</h2>
+    </header>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <a href="images/mark11.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Iron Man Suit Mark I</h3></header>
+          <figure>
+            <img src="images/mark11.jpg" alt="Iron Man Suit Mark I" />
+          </figure>
+          <p>The prototype built in a cave — proof that I'm still a genius.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/mark3.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Iron Man Suit Mark III</h3></header>
+          <figure>
+            <img src="images/mark3.jpg" alt="Iron Man Suit Mark III" />
+          </figure>
+          <p>The first real suit with flight stabilization and weapons system.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/mark2.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Iron Man Suit Mark XLII</h3></header>
+          <figure>
+            <img src="images/mark2.jpg" alt="Iron Man Suit Mark XLII" />
+          </figure>
+          <p>Modular armor with remote control capability — fully autonomous suit.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/hulkbuster.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Hulkbuster Armor</h3></header>
+          <figure>
+            <img src="images/hulkbuster.jpg" alt="Hulkbuster Armor" />
+          </figure>
+          <p>Designed to stop the Hulk — built with Bruce Banner’s input.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/edith.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>EDITH Glasses</h3></header>
+          <figure>
+            <img src="images/edith.jpg" alt="EDITH Glasses" />
+          </figure>
+          <p>Even Dead, I’m The Hero — smart surveillance and AI combat assistant.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/jarvis.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>J.A.R.V.I.S. AI</h3></header>
+          <figure>
+            <img src="images/jarvis.jpg" alt="J.A.R.V.I.S. AI Interface" />
+          </figure>
+          <p>Just A Rather Very Intelligent System — voice-operated AI companion.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/tri.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>S.T.A.R.K. Tricarrier</h3></header>
+          <figure>
+            <img src="images/tri.jpg" alt="S.T.A.R.K. Tricarrier" />
+          </figure>
+          <p>Next-gen floating battleship with stealth and repulsor tech — for S.H.I.E.L.D.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/arcreactor.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Arc Reactor</h3></header>
+          <figure>
+            <img src="images/arcreactor.jpg" alt="Arc Reactor Core" />
+          </figure>
+          <p>A clean energy source and my life-saving innovation — miniaturized fusion.</p>
+        </a>
+      </article>
+
+      <article class="project-card">
+        <a href="images/timegps.jpg" target="_blank" rel="noopener noreferrer">
+          <header><h3>Time-Space GPS</h3></header>
+          <figure>
+            <img src="images/timegps.jpg" alt="Time-Space GPS Device" />
+          </figure>
+          <p>Developed with Banner and Pym — used to navigate the Quantum Realm.</p>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <section id="certifications" aria-labelledby="cert-heading">
+  <div class="container">
+    <header>
+      <h2 id="cert-heading">Certifications & Awards</h2>
+    </header>
+
+    <div class="cert-grid">
+      <article class="cert-card">
+        <figure>
+          <img src="images/trophy.jpg" alt="Tony receiving the Best Innovator Award" />
+          <figcaption>Best Innovator Award 2023</figcaption>
+        </figure>
+        <header>
+          <h3>Best Innovator</h3>
+        </header>
+        <p>Presented by the Global Tech Council for exceptional innovation in clean energy and AI.</p>
+        <footer>
+          <a href="award1.pdf" class="btn" target="_blank" rel="noopener">View Certificate</a>
+        </footer>
+      </article>
+
+      <article class="cert-card">
+        <figure>
+          <img src="images/ai.png" alt="Tony's AI certification badge" />
+          <figcaption>Certified AI Expert</figcaption>
+        </figure>
+        <header>
+          <h3>AI Expert Certification</h3>
+        </header>
+        <p>Issued by MIT Tech Labs after completion of advanced Artificial Intelligence training.</p>
+        <footer>
+          <a href="cert_ai.pdf" class="btn" target="_blank" rel="noopener">View Certificate</a>
+        </footer>
+      </article>
+
+      <article class="cert-card">
+        <figure>
+          <img src="images/leader.jpg" alt="Leadership award presented to Tony Stark" />
+          <figcaption>Avengers Leadership Award</figcaption>
+        </figure>
+        <header>
+          <h3>Leadership Recognition</h3>
+        </header>
+        <p>Awarded for excellence in leadership and sacrifice during the Avengers Initiative.</p>
+        <footer>
+          <a href="award_avengers.pdf" class="btn" target="_blank" rel="noopener">View Certificate</a>
+        </footer>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <form action="C:\Users\HP\Desktop\Project1\message.txt">
+          <label for="name">Name:</label>
+          <input id="name" name="name" type="text" required />
+          
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email" required />
+          
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+          
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+   <div class="cbtn"> 
+      <p><button id="email-button">EMAIL</p></button>
+      <p><button id="call-button"> CALL</p></button>
+    </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('theme-toggle').onclick = function () {
+      document.body.classList.toggle('dark');
+    };
+  </script>
+
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('section').forEach(section => {
+    observer.observe(section);
+  });
+</script>
+
+<script>
+  const profileImg = document.getElementById('profile-img');
+  const profileImages = [
+    'images/frame/1.jpg',
+    'images/frame/2.jpg',
+    'images/frame/3.jpg',
+    'images/frame/4.jpg',
+    'images/frame/5.jpg',
+    'images/frame/6.jpg'
+  ];
+  let current = 0;
+
+  setInterval(() => {
+    current = (current + 1) % profileImages.length;
+    profileImg.style.opacity = 0;
+    setTimeout(() => {
+      profileImg.src = profileImages[current];
+      profileImg.style.opacity = 1;
+    }, 300);
+  }, 4000); // change every 4 seconds
+</script>
+
+</body>
+</html>
